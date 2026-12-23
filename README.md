@@ -1,4 +1,4 @@
-# Sistem Aspirasi Mahasiswa (Proyek Akhir PBO Tahap 1)
+﻿# Sistem Aspirasi Mahasiswa (Proyek Akhir PBO Tahap 1)
 
 **Nama:** Muhammad Talkhis Al Rawi\
 **NIM:** 25110110049\
@@ -51,4 +51,5 @@ database itu (cadangkan jika datanya penting), lalu impor ulang.
 ![Tampilan Utama Sistem Aspirasi Mahasiswa](docs/images/05-gui-utama.png)
 
 * **[Lihat Laporan Lengkap & 10 Lampiran Screenshot (Online)](docs/LAPORAN.md)**
-* **[Unduh Dokumen Laporan Proyek Akhir PBO (PDF)](docs/Dokumentasi_Proyek_Akhir_PBO_Sistem_Aspirasi.pdf)**
+* **[Unduh Dokumen Laporan Proyek Akhir PBO (PDF)](docs/Dokumentasi%20Proyek%20PBO%20Tahap%201.pdf)**
+
