@@ -45,4 +45,10 @@ database itu (cadangkan jika datanya penting), lalu impor ulang.
 - Polimorfisme: `info_status()` di `models/kategori.py`
 - Abstraksi: `BaseDAO` di `database/base_dao.py`
 
-* ?? *[Baca Laporan Lengkap & Lampiran Screenshot Online](docs/LAPORAN.md)*
+
+## Dokumentasi & Laporan Proyek
+
+![Tampilan Utama Sistem Aspirasi Mahasiswa](docs/images/05-gui-utama.png)
+
+* **[Lihat Laporan Lengkap & 10 Lampiran Screenshot (Online)](docs/LAPORAN.md)**
+* **[Unduh Dokumen Laporan Proyek Akhir PBO (PDF)](docs/Dokumentasi_Proyek_Akhir_PBO_Sistem_Aspirasi.pdf)**
