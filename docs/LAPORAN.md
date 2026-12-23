@@ -1,12 +1,12 @@
 # Laporan Dokumentasi Proyek Akhir PBO Tahap 1
-**Sistem Aspirasi Mahasiswa — STIKOM CKI Jakarta**
+
+**Sistem Aspirasi Mahasiswa - STIKOM CKI Jakarta**
 
 * **Nama:** Muhammad Talkhis Al Rawi
 * **NIM:** 25110110049
 * **Prodi:** Teknik Informatika (S1) - Semester 3
 * **Unduh PDF:** [Dokumentasi_Proyek_Akhir_PBO_Sistem_Aspirasi.pdf](Dokumentasi_Proyek_Akhir_PBO_Sistem_Aspirasi.pdf)
 
----
 ## 1. Struktur Proyek & Kode Sumber (VS Code)
 ![Struktur Proyek](images/01-struktur-vscode.png)
 
