@@ -1,9 +1,10 @@
 # Sistem Aspirasi Mahasiswa (Proyek Akhir PBO Tahap 1)
 
-Nama: Muhammad Talkhis Al Rawi
-NIM: 25110110049
-Prodi: Teknik Informatika (S1), Semester 3
-Kampus: STIKOM CKI Jakarta
+**Nama:** Muhammad Talkhis Al Rawi\
+**NIM:** 25110110049\
+**Prodi:** Teknik Informatika (S1)\
+**Semester:** 3\
+**Kampus:** STIKOM CKI Jakarta
 
 ## Struktur
     main.py          titik masuk aplikasi
@@ -43,27 +44,3 @@ database itu (cadangkan jika datanya penting), lalu impor ulang.
 - Pewarisan: Aspirasi -> AspirasiMahasiswa -> 5 kategori
 - Polimorfisme: `info_status()` di `models/kategori.py`
 - Abstraksi: `BaseDAO` di `database/base_dao.py`
-
-## Git
-Jalankan di folder proyek. Buat repositori kosong di GitHub lebih dulu.
-
-    git init -b main
-    git add README.md .gitignore requirements.txt db_aspirasi.sql
-    git commit -m "Tambah README, requirements, dan skema database"
-
-    git switch -c model
-    git add models
-    git commit -m "Tambah class model aspirasi"
-
-    git switch -c database
-    git add database
-    git commit -m "Tambah koneksi MySQL dan DAO"
-
-    git switch -c gui
-    git add views assets main.py
-    git commit -m "Tambah prototipe GUI Tkinter"
-
-    git switch main
-    git merge gui
-    git remote add origin <URL_REPOSITORI>
-    git push -u origin main model database gui
