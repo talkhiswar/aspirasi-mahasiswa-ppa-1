@@ -44,3 +44,5 @@ database itu (cadangkan jika datanya penting), lalu impor ulang.
 - Pewarisan: Aspirasi -> AspirasiMahasiswa -> 5 kategori
 - Polimorfisme: `info_status()` di `models/kategori.py`
 - Abstraksi: `BaseDAO` di `database/base_dao.py`
+
+* ?? *[Baca Laporan Lengkap & Lampiran Screenshot Online](docs/LAPORAN.md)*
