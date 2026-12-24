@@ -1,6 +1,6 @@
 # SISTEM ASPIRASI MAHASISWA
 
-**STIKOM CKI Jakarta | Proyek Akhir Pemrograman Berorientasi Objek (Tahap 1)**
+<strong>STIKOM CKI Jakarta</strong> | Proyek Akhir Pemrograman Berorientasi Objek (Tahap 1)
 
 Aplikasi Sistem Aspirasi Mahasiswa merupakan aplikasi desktop untuk membantu mahasiswa menyampaikan aspirasi berupa keluhan, saran, kritik, masukan, dan solusi.
 
