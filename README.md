@@ -46,12 +46,14 @@ Sistem-Aspirasi-Mahasiswa/
 
 ## CARA MENGUJI
 
-| No | Skenario Pengujian | Langkah | Hasil yang Diharapkan |
-|---|---|---|---|
-| 1 | Tambah Aspirasi | Isi form dan klik Simpan | Data tersimpan di tabel |
-| 2 | Ubah Data | Pilih data dan klik Ubah | Data berhasil diperbarui |
-| 3 | Hapus Data | Pilih data dan klik Hapus | Data terhapus dari tabel |
-| 4 | Simpan Solusi | Isi kolom solusi dan klik Simpan Solusi | Solusi berhasil disimpan |
+| No | Langkah | Hasil yang diharapkan |
+|---|---|---|
+| 1 | Simpan dengan judul kosong | Muncul peringatan |
+| 2 | Isi semua, klik Simpan | Data muncul di tabel |
+| 3 | Pilih baris, ganti judul, klik Ubah | Judul berubah |
+| 4 | Pilih baris, isi solusi, klik Simpan Solusi | Status Selesai |
+| 5 | Pilih baris, klik Hapus | Data hilang |
+| 6 | Matikan MySQL, klik Muat Ulang | Pesan error, aplikasi tetap terbuka |
 
 ---
 
