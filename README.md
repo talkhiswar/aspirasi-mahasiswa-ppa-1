@@ -37,7 +37,7 @@ Sistem-Aspirasi-Mahasiswa/
 ├── main.py
 ├── README.md
 ├── _config.yml
-└── Dokumentasi_PPA_PBO_TAHAP_1.pdf
+└── docs/Dokumentasi_PPA_PBO_TAHAP_1.pdf
 ```
 
 ## DOKUMENTASI
