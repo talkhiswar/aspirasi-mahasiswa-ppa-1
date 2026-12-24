@@ -1,0 +1,10 @@
+theme: jekyll-theme-cayman
+
+title: Sistem Aspirasi Mahasiswa
+
+description: Proyek Akhir Pemrograman Berorientasi Objek (Tahap 1)
+
+markdown: kramdown
+
+sass:
+  style: compressed

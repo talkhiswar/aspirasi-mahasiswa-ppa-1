@@ -1,0 +1,251 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+/* ==============================
+   WARNA UTAMA NAVY & GOLD
+============================== */
+
+:root {
+  --navy: #071a3d;
+  --navy-light: #102b59;
+  --gold: #f5b51b;
+  --gold-light: #ffd45a;
+  --background: #f2f3f5;
+  --white: #ffffff;
+  --text: #17243a;
+  --teal: #13847e;
+}
+
+/* ==============================
+   BACKGROUND WEBSITE
+============================== */
+
+body {
+  background: var(--background);
+  color: var(--text);
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* ==============================
+   HEADER
+============================== */
+
+.page-header {
+  background: linear-gradient(
+    120deg,
+    #061632 0%,
+    #0b2450 55%,
+    #102e5d 100%
+  );
+
+  border-bottom: 5px solid var(--gold);
+  padding: 3rem 1.5rem;
+}
+
+.project-name {
+  color: var(--gold) !important;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.project-tagline {
+  color: var(--white) !important;
+  font-size: 1.1rem;
+}
+
+/* ==============================
+   TOMBOL HEADER
+============================== */
+
+.btn {
+  background: var(--gold) !important;
+  color: var(--navy) !important;
+  border: 1px solid var(--gold) !important;
+  border-radius: 8px;
+  font-weight: 700;
+  transition: 0.25s;
+}
+
+.btn:hover {
+  background: var(--gold-light) !important;
+  transform: translateY(-2px);
+}
+
+/* ==============================
+   AREA KONTEN
+============================== */
+
+.main-content {
+  max-width: 1100px;
+  padding: 2.5rem 2rem;
+  background: var(--background);
+}
+
+/* ==============================
+   JUDUL BAGIAN
+============================== */
+
+.main-content h2 {
+  color: var(--navy);
+  font-size: 1.35rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  border-bottom: 3px solid var(--gold);
+  padding-bottom: 10px;
+  margin-top: 2.2rem;
+}
+
+.main-content h3 {
+  color: var(--navy-light);
+  font-weight: 700;
+}
+
+/* ==============================
+   TEKS DAN LINK
+============================== */
+
+.main-content p,
+.main-content li {
+  color: var(--text);
+  line-height: 1.8;
+}
+
+.main-content a {
+  color: #174f9c;
+  font-weight: 600;
+}
+
+.main-content a:hover {
+  color: #bd8610;
+}
+
+/* ==============================
+   DAFTAR FITUR
+============================== */
+
+.main-content ul {
+  padding-left: 1.5rem;
+}
+
+.main-content li::marker {
+  color: var(--gold);
+}
+
+/* ==============================
+   TABEL
+============================== */
+
+.main-content table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--white);
+  border: 1px solid #d5dce7;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 3px 10px rgba(7, 26, 61, 0.08);
+}
+
+.main-content table th {
+  background: var(--navy);
+  color: var(--white);
+  font-weight: 700;
+  text-align: center;
+  border: 1px solid #31476a;
+  padding: 12px;
+}
+
+.main-content table td {
+  border: 1px solid #d5dce7;
+  padding: 10px 12px;
+  color: var(--text);
+}
+
+.main-content table tr:nth-child(even) {
+  background: #f0f3f8;
+}
+
+.main-content table tr:hover {
+  background: #fff7df;
+}
+
+/* ==============================
+   KOTAK KODE STRUKTUR PROYEK
+============================== */
+
+.main-content pre {
+  background: #e9edf3;
+  border: 1px solid #cbd3df;
+  border-left: 4px solid var(--gold);
+  border-radius: 8px;
+  padding: 18px;
+  color: var(--navy);
+}
+
+.main-content code {
+  color: var(--navy);
+}
+
+/* ==============================
+   GARIS PEMBATAS
+============================== */
+
+hr {
+  border: 0;
+  border-top: 2px solid var(--gold);
+  margin: 2rem 0;
+}
+
+/* ==============================
+   FOOTER
+============================== */
+
+.site-footer {
+  background: var(--navy);
+  color: var(--white);
+  border-top: 5px solid var(--gold);
+  padding: 25px;
+  text-align: center;
+}
+
+.site-footer,
+.site-footer a {
+  color: var(--white) !important;
+}
+
+.site-footer-owner,
+.site-footer-credits {
+  color: var(--white) !important;
+}
+
+/* ==============================
+   TAMPILAN HP
+============================== */
+
+@media screen and (max-width: 700px) {
+
+  .page-header {
+    padding: 2rem 1rem;
+  }
+
+  .project-name {
+    font-size: 1.8rem;
+  }
+
+  .project-tagline {
+    font-size: 0.95rem;
+  }
+
+  .main-content {
+    padding: 1.5rem 1rem;
+  }
+
+  .main-content table {
+    font-size: 0.78rem;
+    display: block;
+    overflow-x: auto;
+  }
+
+}

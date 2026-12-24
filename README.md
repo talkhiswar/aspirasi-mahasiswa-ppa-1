@@ -1,58 +1,58 @@
-# Sistem Aspirasi Mahasiswa (Proyek Akhir PBO Tahap 1)
+# SISTEM ASPIRASI MAHASISWA
 
-**Nama:** Muhammad Talkhis Al Rawi\
-**NIM:** 25110110049\
-**Prodi:** Teknik Informatika (S1)\
-**Semester:** 3\
-**Kampus:** STIKOM CKI Jakarta
+**STIKOM CKI Jakarta | Proyek Akhir Pemrograman Berorientasi Objek (Tahap 1)**
 
-## Struktur
-    main.py          titik masuk aplikasi
-    models/          class entitas (4 pilar PBO)
-    database/        koneksi MySQL dan DAO
-    views/           form input dan tabel
-    assets/          ikon aplikasi
-    db_aspirasi.sql  skema dan data awal
+Aplikasi Sistem Aspirasi Mahasiswa merupakan aplikasi desktop untuk membantu mahasiswa menyampaikan aspirasi berupa keluhan, saran, kritik, masukan, dan solusi.
 
-## Cara menjalankan
-1. Buka XAMPP, klik Start pada Apache dan MySQL.
-2. Buka http://localhost/phpmyadmin, pilih menu Import, pilih
-   `db_aspirasi.sql`, lalu klik Go/Kirim.
-3. Di terminal VS Code, dari folder proyek:
+## FITUR UTAMA
 
-       pip install -r requirements.txt
-       python main.py
+- Input aspirasi mahasiswa.
+- Mengelola data aspirasi (Simpan, Ubah, dan Hapus).
+- Memilih kategori aspirasi.
+- Menyimpan solusi aspirasi.
+- Melihat status aspirasi.
+- Menampilkan rekap data aspirasi.
 
-Koneksi memakai user `root` tanpa password. Jika berbeda, ubah
-`database/config.py`.
+## IDENTITAS PROYEK
 
-Jika `db_aspirasi` lama sudah ada dengan susunan kolom berbeda, hapus dulu
-database itu (cadangkan jika datanya penting), lalu impor ulang.
+| Keterangan | Informasi |
+|---|---|
+| Nama | Muhammad Talkhis Al Rawi |
+| NIM | 25110110049 |
+| Program Studi | Teknik Informatika (S1) |
+| Kampus | STIKOM CKI Jakarta |
+| Mata Kuliah | Pemrograman Berorientasi Objek |
+| Proyek | Proyek Akhir PBO Tahap 1 |
 
-## Cara menguji
-| No | Langkah | Hasil yang diharapkan |
-|----|---------|-----------------------|
-| 1 | Simpan dengan judul kosong | Muncul peringatan |
-| 2 | Isi semua, klik Simpan | Data muncul di tabel |
-| 3 | Pilih baris, ganti judul, klik Ubah | Judul berubah |
-| 4 | Pilih baris, isi solusi, klik Simpan Solusi | Status Selesai |
-| 5 | Pilih baris, klik Hapus | Data hilang |
-| 6 | Matikan MySQL, klik Muat Ulang | Pesan error, aplikasi tetap terbuka |
+## STRUKTUR PROYEK
 
-## 4 Pilar PBO
-- Enkapsulasi: atribut private dan @property di `models/aspirasi.py`
-- Pewarisan: Aspirasi -> AspirasiMahasiswa -> 5 kategori
-- Polimorfisme: `info_status()` di `models/kategori.py`
-- Abstraksi: `BaseDAO` di `database/base_dao.py`
+```text
+Sistem-Aspirasi-Mahasiswa/
+├── models/
+├── database/
+├── views/
+├── assets/
+│   └── css/
+│       └── style.scss
+├── main.py
+├── README.md
+├── _config.yml
+└── Dokumentasi_PPA_PBO_TAHAP_1.pdf
+```
 
+## DOKUMENTASI
 
-## Dokumentasi & Laporan Proyek
+[📄 Lihat Dokumentasi PPA PBO Tahap 1](Dokumentasi_PPA_PBO_TAHAP_1.pdf)
 
-![Tampilan Utama Sistem Aspirasi Mahasiswa](docs/images/05-gui-utama.png)
+## CARA MENGUJI
 
-* **[Lihat Laporan Lengkap & 10 Lampiran Screenshot (Online)](docs/LAPORAN.md)**
-* **[Unduh Dokumen Laporan Proyek Akhir PBO (PDF)](docs/Dokumentasi_PPA_PBO_Tahap_1.pdf)**
+| No | Skenario Pengujian | Langkah | Hasil yang Diharapkan |
+|---|---|---|---|
+| 1 | Tambah Aspirasi | Isi form dan klik Simpan | Data tersimpan di tabel |
+| 2 | Ubah Data | Pilih data dan klik Ubah | Data berhasil diperbarui |
+| 3 | Hapus Data | Pilih data dan klik Hapus | Data terhapus dari tabel |
+| 4 | Simpan Solusi | Isi kolom solusi dan klik Simpan Solusi | Solusi berhasil disimpan |
 
+---
 
-
-
+© 2026 Sistem Aspirasi Mahasiswa · STIKOM CKI Jakarta
