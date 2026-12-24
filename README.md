@@ -35,6 +35,8 @@ Sistem-Aspirasi-Mahasiswa/
 │   └── css/
 │       └── style.scss
 ├── main.py
+├── db_aspirasi.sql
+├── requirements.txt
 ├── README.md
 ├── _config.yml
 └── docs/Dokumentasi_PPA_PBO_TAHAP_1.pdf
