@@ -42,7 +42,7 @@ Sistem-Aspirasi-Mahasiswa/
 
 ## DOKUMENTASI
 
-[📄 Lihat Dokumentasi PPA PBO Tahap 1](Dokumentasi_PPA_PBO_TAHAP_1.pdf)
+[📄 Lihat Dokumentasi PPA PBO Tahap 1](docs/Dokumentasi_PPA_PBO_TAHAP_1.pdf)
 
 ## CARA MENGUJI
 
