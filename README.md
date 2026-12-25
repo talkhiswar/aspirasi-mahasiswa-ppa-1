@@ -43,6 +43,3 @@ database itu (cadangkan jika datanya penting), lalu impor ulang.
 - Pewarisan: Aspirasi -> AspirasiMahasiswa -> 5 kategori
 - Polimorfisme: `info_status()` di `models/kategori.py`
 - Abstraksi: `BaseDAO` di `database/base_dao.py`
-
-## Git
-Jalankan di folder proyek. Buat repositori kosong di GitHub lebih dulu.
