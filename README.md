@@ -1,45 +1,50 @@
-# Sistem Aspirasi Mahasiswa (Proyek Akhir PBO Tahap 1)
+﻿# SISTEM ASPIRASI MAHASISWA
 
-Nama: Muhammad Talkhis Al Rawi
-NIM: 25110110049
-Prodi: Teknik Informatika (S1), Semester 3
-Kampus: STIKOM CKI Jakarta
+STIKOM CKI Jakarta | Proyek Akhir Pemrograman Berorientasi Objek (Tahap 1)
 
-## Struktur
-    main.py          titik masuk aplikasi
-    models/          class entitas (4 pilar PBO)
-    database/        koneksi MySQL dan DAO
-    views/           form input dan tabel
-    assets/          ikon aplikasi
-    db_aspirasi.sql  skema dan data awal
+Aplikasi Sistem Aspirasi Mahasiswa merupakan aplikasi desktop untuk membantu mahasiswa menyampaikan aspirasi berupa keluhan, saran, kritik, masukan, dan solusi.
 
-## Cara menjalankan
-1. Buka XAMPP, klik Start pada Apache dan MySQL.
-2. Buka http://localhost/phpmyadmin, pilih menu Import, pilih
-   `db_aspirasi.sql`, lalu klik Go/Kirim.
-3. Di terminal VS Code, dari folder proyek:
+## FITUR UTAMA
 
-       pip install -r requirements.txt
-       python main.py
+- Input aspirasi mahasiswa
+- Mengelola data aspirasi (Simpan, Ubah, dan Hapus)
+- Memilih kategori aspirasi
+- Menyimpan solusi aspirasi
+- Melihat status aspirasi
+- Menampilkan rekap data aspirasi
 
-Koneksi memakai user `root` tanpa password. Jika berbeda, ubah
-`database/config.py`.
+## IDENTITAS PROYEK
 
-Jika `db_aspirasi` lama sudah ada dengan susunan kolom berbeda, hapus dulu
-database itu (cadangkan jika datanya penting), lalu impor ulang.
+| Keterangan | Informasi |
+| :--- | :--- |
+| Nama | Muhammad Talkhis Al Rawi |
+| NIM | 25110110049 |
+| Program Studi | Teknik Informatika (S1) |
+| Kampus | STIKOM CKI Jakarta |
+| Mata Kuliah | Pemrograman Berorientasi Objek |
+| Proyek | Proyek Akhir PBO Tahap 1 |
 
-## Cara menguji
-| No | Langkah | Hasil yang diharapkan |
-|----|---------|-----------------------|
-| 1 | Simpan dengan judul kosong | Muncul peringatan |
-| 2 | Isi semua, klik Simpan | Data muncul di tabel |
-| 3 | Pilih baris, ganti judul, klik Ubah | Judul berubah |
-| 4 | Pilih baris, isi solusi, klik Simpan Solusi | Status Selesai |
-| 5 | Pilih baris, klik Hapus | Data hilang |
-| 6 | Matikan MySQL, klik Muat Ulang | Pesan error, aplikasi tetap terbuka |
+## STRUKTUR PROYEK
 
-## 4 Pilar PBO
-- Enkapsulasi: atribut private dan @property di `models/aspirasi.py`
-- Pewarisan: Aspirasi -> AspirasiMahasiswa -> 5 kategori
-- Polimorfisme: `info_status()` di `models/kategori.py`
-- Abstraksi: `BaseDAO` di `database/base_dao.py`
+```text
+Sistem-Aspirasi-Mahasiswa/
+├── models/
+├── database/
+├── views/
+├── assets/
+│   └── css/
+│       └── style.scss
+├── main.py
+├── db_aspirasi.sql
+├── requirements.txt
+├── README.md
+├── _config.yml
+└── docs/Dokumentasi_PPA_PBO_TAHAP_1.pdf
+```
+
+## PENERAPAN 4 PILAR PBO
+
+1. Encapsulation (Enkapsulasi): Membungkus atribut dan data aspirasi mahasiswa menggunakan access modifier serta metode getter dan setter agar keamanan dan integritas data terjaga.
+2. Inheritance (Pewarisan): Mewariskan atribut dan perilaku umum dari kelas induk (parent class) ke kelas turunan (child class) sehingga struktur kode lebih efisien dan tidak berulang.
+3. Polymorphism (Polimorfisme): Memungkinkan objek atau metode yang sama memiliki perilaku berbeda sesuai kebutuhan pengolahan kategori atau status aspirasi.
+4. Abstraction (Abstraksi): Menyembunyikan detail kompleksitas pemrosesan data dan koneksi basis data di balik antarmuka yang sederhana bagi pengguna.
