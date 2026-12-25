@@ -13,6 +13,17 @@ Aplikasi Sistem Aspirasi Mahasiswa merupakan aplikasi desktop untuk membantu mah
 - Melihat status aspirasi
 - Menampilkan rekap data aspirasi
 
+## TAMPILAN APLIKASI
+
+![Tampilan aplikasi](docs/images/05-gui-utama.png)
+
+## CARA MENJALANKAN
+
+1. Aktifkan MySQL di XAMPP.
+2. Impor file `db_aspirasi.sql` lewat phpMyAdmin.
+3. Install kebutuhan: `pip install -r requirements.txt`
+4. Jalankan: `python main.py`
+
 ## IDENTITAS PROYEK
 
 | Keterangan | Informasi |
