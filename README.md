@@ -38,20 +38,19 @@ Aplikasi Sistem Aspirasi Mahasiswa merupakan aplikasi desktop untuk membantu mah
 ## STRUKTUR PROYEK
 
 ```text
-Sistem-Aspirasi-Mahasiswa/
-├── models/
-├── database/
-├── views/
+sistem_aspirasi/
+├── _includes/
 ├── assets/
-│   └── css/
-│       └── style.scss
-├── main.py
-├── db_aspirasi.sql
-├── requirements.txt
-├── README.md
+├── database/
+├── docs/
+├── models/
+├── views/
 ├── _config.yml
-└── docs/Dokumentasi_PPA_PBO_TAHAP_1.pdf
-```
+├── .gitignore
+├── db_aspirasi.sql
+├── main.py
+├── README.md
+└── requirements.txt
 
 ## PENERAPAN 4 PILAR PBO
 
