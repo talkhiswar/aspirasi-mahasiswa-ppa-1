@@ -59,3 +59,11 @@ Sistem-Aspirasi-Mahasiswa/
 | 4 | Pilih baris, isi solusi, klik Simpan Solusi | Status Selesai |
 | 5 | Pilih baris, klik Hapus | Data hilang |
 | 6 | Matikan MySQL, klik Muat Ulang | Pesan error, aplikasi tetap terbuka |
+
+---
+
+## DOKUMENTASI PROYEK
+
+Dokumentasi lengkap Proyek Akhir Tahap 1, meliputi struktur folder, basis data, tampilan aplikasi, dan repositori.
+
+📄 [Lihat Dokumentasi Proyek (PDF)](docs/Dokumentasi_PPA_PBO_TAHAP_1.pdf)
