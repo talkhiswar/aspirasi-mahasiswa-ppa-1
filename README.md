@@ -44,7 +44,18 @@ Sistem-Aspirasi-Mahasiswa/
 
 ## PENERAPAN 4 PILAR PBO
 
-1. Encapsulation (Enkapsulasi): Membungkus atribut dan data aspirasi mahasiswa menggunakan access modifier serta metode getter dan setter agar keamanan dan integritas data terjaga.
-2. Inheritance (Pewarisan): Mewariskan atribut dan perilaku umum dari kelas induk (parent class) ke kelas turunan (child class) sehingga struktur kode lebih efisien dan tidak berulang.
-3. Polymorphism (Polimorfisme): Memungkinkan objek atau metode yang sama memiliki perilaku berbeda sesuai kebutuhan pengolahan kategori atau status aspirasi.
-4. Abstraction (Abstraksi): Menyembunyikan detail kompleksitas pemrosesan data dan koneksi basis data di balik antarmuka yang sederhana bagi pengguna.
+1. Encapsulation (Enkapsulasi): atribut private dan @property di `models/aspirasi.py`.
+2. Inheritance (Pewarisan): Aspirasi -> AspirasiMahasiswa -> 5 kelas kategori.
+3. Polymorphism (Polimorfisme): `info_status()` berbeda tiap kategori di `models/kategori.py`.
+4. Abstraction (Abstraksi): `BaseDAO` di `database/base_dao.py`.
+
+## CARA MENGUJI
+
+| No | Langkah | Hasil yang diharapkan |
+| :--- | :--- | :--- |
+| 1 | Simpan dengan judul kosong | Muncul peringatan |
+| 2 | Isi semua, klik Simpan | Data muncul di tabel |
+| 3 | Pilih baris, ganti judul, klik Ubah | Judul berubah |
+| 4 | Pilih baris, isi solusi, klik Simpan Solusi | Status Selesai |
+| 5 | Pilih baris, klik Hapus | Data hilang |
+| 6 | Matikan MySQL, klik Muat Ulang | Pesan error, aplikasi tetap terbuka |
